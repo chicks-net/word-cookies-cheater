@@ -1,5 +1,6 @@
 # Word Cookies Cheater
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/chicks-net/word-cookies-cheater/badge)](https://scorecard.dev/viewer/?uri=github.com/chicks-net/word-cookies-cheater)
 [![Open Source Love png2](https://badges.frapsoft.com/os/v2/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/)
 [![forthebadge cc-by](images/badges/cc-by.svg)](https://creativecommons.org/licenses/by/4.0)
 
